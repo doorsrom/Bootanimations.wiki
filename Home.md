@@ -19,7 +19,7 @@ Well, first of all, go to `/default/powered_by_android/` and download the whole 
 We will use `/part0/019.png/` as our example.
 1. Remove the "Powered by Android"-Logo.
 2. Paste your device logo and add it as a layer.
-3. Give it an offset of 96px from the bottom and center it in the width.
+3. Give it an offset of 96px from the bottom and center it horizontally.
 4. You are done for this file.
 You can export this to replace every file from `/part0/019.png` to `/part0/076.png`.
 
