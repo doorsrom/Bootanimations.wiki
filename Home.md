@@ -34,6 +34,6 @@ Just one thing that might help you for faster editing:
 The Windows logo fades in in the same steps from `/part0/000.png` to `/part0/018.png` (but **does not** fade out).
 
 ## Finishing the bootanimation
-Now that you are done with it, zip everything as "stored" (do **not** compress it) and save that file as `bootanimation.zip` and you are done!
+Now that you are done with it, zip everything as "stored" (do **not** compress it), save that file as `bootanimation.zip` and you are done!
 
 If you don't have Write access in this repository yet, you can share this bootanimation in [our telegram group](t.me/windowsexperience) or send it to me [privately](t.me/lucx1).
