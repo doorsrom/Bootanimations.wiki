@@ -12,7 +12,7 @@ Well, first of all, go to `/default/powered_by_android/` and download the whole 
 ## Selecting and adjusting the logo
 * Before doing anything, I would suggest you ask in [our telegram group](t.me/windowsexperience) if your selected device logo is fine.
 * The logo has to be white (with grey accents if needed), everything except for it has to be transparent.
-* The logo has to have a width or a height of 256px. The other side needs to be smaller than the 256px one.
+* The logo has to have a width or a height of 256px. The other side needs to be smaller than the 256px one (if it is a really small logo, you may make it smaller than that but please ask before deciding over that).
   - Example: Let's say your logo is 1300\*650. Then you would have to scale it down to 256*128.
 
 ## Adding the Logo in one of the images
