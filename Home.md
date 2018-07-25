@@ -10,6 +10,7 @@ You can help us make bootanimations for (almost) every device existing. Here is 
 Well, first of all, go to `/default/powered_by_android/` and download the whole content of it except for bootanimation.zip. Then we can start.
 
 ## Selecting and adjusting the logo
+* Before doing anything, I would suggest you ask in [our telegram group](t.me/windowsexperience) if your selected device logo is fine.
 * The logo has to be white (with grey accents if needed), everything except for it has to be transparent.
 * The logo has to have a width or a height of 256px. The other side needs to be smaller than the 256px one.
   - Example: Let's say your logo is 1300*650. Then you would have to scale it down to 256*128.
