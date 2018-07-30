@@ -7,13 +7,13 @@ In order to keep the source easily visible in GitHub, all files of the bootanima
 
 # You want to contribute?
 You can help us make bootanimations for (almost) every device existing. Here is a documentation of how the device model is supposed to be shown in the bootanimation.
-Well, first of all, go to `/default/powered_by_android/` and download the whole content of it except for `bootanimation.zip`. Then we can start.
+Well, first of all, go to `/default/` and download the whole content of it except for `bootanimation.zip`. Then we can start.
 
 ## Selecting and adjusting the logo
 * Before doing anything, I would suggest you ask in [our telegram group](https://t.me/windowsexperience) if your selected device logo is fine.
 * The logo has to be white (with grey accents if needed), everything except for it has to be transparent.
-* The logo has to have a width or a height of 256px. The other side needs to be smaller than the 256px one (if it is a really small logo, you may make it smaller than that but please ask before deciding over that).
-  - Example: Let's say your logo is 1300\*650. Then you would have to scale it down to 256*128.
+* The logo has to have a width of 512px or a height of 256px. The other side needs to be smaller (if it is a really small logo, you may make it smaller than that but please ask before deciding over that).
+  - Example: Let's say your logo is 1300\*325. Then you would have to scale it down to 512*128.
 
 ## Adding the Logo in one of the images
 We will use `/part0/019.png/` as our example.
